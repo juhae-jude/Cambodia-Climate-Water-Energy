@@ -1,4 +1,4 @@
-year,hydro_gwh,coal_gwh,oil_gwh,solar_gwh,biomass_gwh,import_gwh,total_supply_gwh,energy_sold_gwh,peak_demand_mw,basis,source
-2018,,,,,,,9738.78,8649.16,,,EAC 2022 Table 12 p.31
-2019,,,,,,,11737.90,10378.37,,,EAC 2022 Table 12 p.31
-2020,3860.03,3918.87,446.91,289.76,65.54,,12400.75,11092.16,,sent_out,EAC 2020 p.21 (by source); EAC 2022 Table 12 p.31
+year,hydro_gwh,coal_gwh,oil_gwh,solar_gwh,biomass_gwh,domestic_gwh,import_th_gwh,import_vn_gwh,import_la_gwh,import_gwh,total_supply_gwh,energy_sold_gwh,capacity_mw,basis,source
+2018,,,,,,,,,,,9738.78,8649.16,,,EAC 2022 Table 12 p.31
+2019,,,,,,8675.24,1161.21,1772.21,129.23,3062.65,11737.90,10378.37,2442.5,sent_out,EAC 2020 Table 11 p.31
+2020,3860.03,3918.87,446.91,289.76,65.54,8581.11,809.78,1247.02,1762.84,3819.64,12400.75,11092.16,2991.1,sent_out,EAC 2020 p.21 + Table 11 p.31
