@@ -1,4 +1,4 @@
-year,hydro_gwh,coal_gwh,import_gwh,total_supply_gwh,peak_demand_mw,source,page
-2018,,,,,,,
-2019,,,,,,,
-2020,3860.03,3918.87,,,,,
+year,hydro_gwh,coal_gwh,oil_gwh,solar_gwh,biomass_gwh,import_gwh,total_supply_gwh,peak_demand_mw,source,page
+2018,,,,,,,,,,
+2019,,,,,,,,,,
+2020,3860.03,3918.87,446.91,289.76,65.54,,,,EAC Power Sector Report 2020 (Khmer),p.21
